@@ -1,0 +1,1 @@
+{"methods":["GET","DELETE"],"personal_data_fields":["email","password"],"purpose":"Pull every profile as fast as possible.","site":"https://someone-elses-site.example","user_agent":"Mozilla/5.0 Chrome/120.0 Safari/537.36","writes_enabled":true}
